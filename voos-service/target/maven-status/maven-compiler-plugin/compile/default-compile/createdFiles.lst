@@ -1,0 +1,14 @@
+br/com/mundoviagens/voos/repository/FlightRouteRepository.class
+br/com/mundoviagens/voos/service/FlightService$Route.class
+br/com/mundoviagens/voos/domain/FlightRoute.class
+br/com/mundoviagens/voos/web/InternalFlightController.class
+br/com/mundoviagens/voos/security/SecurityConfig.class
+br/com/mundoviagens/voos/VoosApplication.class
+br/com/mundoviagens/voos/service/FlightService$Flight.class
+br/com/mundoviagens/voos/domain/AssentoReservado.class
+br/com/mundoviagens/voos/web/FlightController.class
+br/com/mundoviagens/voos/security/InternalToken.class
+br/com/mundoviagens/voos/repository/AssentoRepository.class
+br/com/mundoviagens/voos/service/FlightService.class
+br/com/mundoviagens/voos/web/InternalFlightController$AssentoRequest.class
+br/com/mundoviagens/voos/web/ApiExceptionHandler.class

@@ -1,0 +1,16 @@
+/home/bruno/Downloads/mundo-viagens/mundo-viagens/backend/hoteis-service/src/main/java/br/com/mundoviagens/hoteis/HoteisApplication.java
+/home/bruno/Downloads/mundo-viagens/mundo-viagens/backend/hoteis-service/src/main/java/br/com/mundoviagens/hoteis/client/ServiceClient.java
+/home/bruno/Downloads/mundo-viagens/mundo-viagens/backend/hoteis-service/src/main/java/br/com/mundoviagens/hoteis/client/UsuariosClient.java
+/home/bruno/Downloads/mundo-viagens/mundo-viagens/backend/hoteis-service/src/main/java/br/com/mundoviagens/hoteis/domain/Hotel.java
+/home/bruno/Downloads/mundo-viagens/mundo-viagens/backend/hoteis-service/src/main/java/br/com/mundoviagens/hoteis/domain/Ocupacao.java
+/home/bruno/Downloads/mundo-viagens/mundo-viagens/backend/hoteis-service/src/main/java/br/com/mundoviagens/hoteis/repository/HotelRepository.java
+/home/bruno/Downloads/mundo-viagens/mundo-viagens/backend/hoteis-service/src/main/java/br/com/mundoviagens/hoteis/repository/OcupacaoRepository.java
+/home/bruno/Downloads/mundo-viagens/mundo-viagens/backend/hoteis-service/src/main/java/br/com/mundoviagens/hoteis/security/CurrentUserFilter.java
+/home/bruno/Downloads/mundo-viagens/mundo-viagens/backend/hoteis-service/src/main/java/br/com/mundoviagens/hoteis/security/InternalToken.java
+/home/bruno/Downloads/mundo-viagens/mundo-viagens/backend/hoteis-service/src/main/java/br/com/mundoviagens/hoteis/security/SecurityConfig.java
+/home/bruno/Downloads/mundo-viagens/mundo-viagens/backend/hoteis-service/src/main/java/br/com/mundoviagens/hoteis/service/CityNames.java
+/home/bruno/Downloads/mundo-viagens/mundo-viagens/backend/hoteis-service/src/main/java/br/com/mundoviagens/hoteis/service/HotelService.java
+/home/bruno/Downloads/mundo-viagens/mundo-viagens/backend/hoteis-service/src/main/java/br/com/mundoviagens/hoteis/web/ApiExceptionHandler.java
+/home/bruno/Downloads/mundo-viagens/mundo-viagens/backend/hoteis-service/src/main/java/br/com/mundoviagens/hoteis/web/Dtos.java
+/home/bruno/Downloads/mundo-viagens/mundo-viagens/backend/hoteis-service/src/main/java/br/com/mundoviagens/hoteis/web/HotelController.java
+/home/bruno/Downloads/mundo-viagens/mundo-viagens/backend/hoteis-service/src/main/java/br/com/mundoviagens/hoteis/web/InternalHotelController.java

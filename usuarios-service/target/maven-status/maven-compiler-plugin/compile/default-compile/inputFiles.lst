@@ -1,0 +1,13 @@
+/home/bruno/Downloads/mundo-viagens/mundo-viagens/backend/usuarios-service/src/main/java/br/com/mundoviagens/usuarios/UsuariosApplication.java
+/home/bruno/Downloads/mundo-viagens/mundo-viagens/backend/usuarios-service/src/main/java/br/com/mundoviagens/usuarios/domain/Role.java
+/home/bruno/Downloads/mundo-viagens/mundo-viagens/backend/usuarios-service/src/main/java/br/com/mundoviagens/usuarios/domain/User.java
+/home/bruno/Downloads/mundo-viagens/mundo-viagens/backend/usuarios-service/src/main/java/br/com/mundoviagens/usuarios/repository/UserRepository.java
+/home/bruno/Downloads/mundo-viagens/mundo-viagens/backend/usuarios-service/src/main/java/br/com/mundoviagens/usuarios/security/InternalToken.java
+/home/bruno/Downloads/mundo-viagens/mundo-viagens/backend/usuarios-service/src/main/java/br/com/mundoviagens/usuarios/security/SecurityConfig.java
+/home/bruno/Downloads/mundo-viagens/mundo-viagens/backend/usuarios-service/src/main/java/br/com/mundoviagens/usuarios/service/AuthService.java
+/home/bruno/Downloads/mundo-viagens/mundo-viagens/backend/usuarios-service/src/main/java/br/com/mundoviagens/usuarios/service/UserService.java
+/home/bruno/Downloads/mundo-viagens/mundo-viagens/backend/usuarios-service/src/main/java/br/com/mundoviagens/usuarios/web/ApiExceptionHandler.java
+/home/bruno/Downloads/mundo-viagens/mundo-viagens/backend/usuarios-service/src/main/java/br/com/mundoviagens/usuarios/web/AuthController.java
+/home/bruno/Downloads/mundo-viagens/mundo-viagens/backend/usuarios-service/src/main/java/br/com/mundoviagens/usuarios/web/Dtos.java
+/home/bruno/Downloads/mundo-viagens/mundo-viagens/backend/usuarios-service/src/main/java/br/com/mundoviagens/usuarios/web/InternalUserController.java
+/home/bruno/Downloads/mundo-viagens/mundo-viagens/backend/usuarios-service/src/main/java/br/com/mundoviagens/usuarios/web/UserController.java
